@@ -1,0 +1,5 @@
+{
+  "name": "RADIUS Management Panel",
+  "description": "A modern, responsive RADIUS management panel for managing PPPoE and VPN users with MikroTik integration. Includes a dashboard for monitoring, user management tables, and detailed statistics.",
+  "requestFramePermissions": []
+}
